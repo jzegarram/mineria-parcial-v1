@@ -1,0 +1,273 @@
+# ============================================================================
+# PYTHON - BACKEND (FastAPI)
+# ============================================================================
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.venv
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ============================================================================
+# NODE / FRONTEND (React)
+# ============================================================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Production build
+build/
+dist/
+.next/
+out/
+
+# Misc
+.DS_Store
+*.pem
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+*.iml
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ============================================================================
+# DATABASE
+# ============================================================================
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# PostgreSQL
+*.pgpass
+*.dump
+
+# ============================================================================
+# UPLOADS & TEMPORARY FILES
+# ============================================================================
+
+# Uploaded datasets
+uploads/
+data/
+tmp/
+temp/
+.tmp/
+
+# Generated files
+dist/
+build/
+*.egg-info/
+
+# Cache
+.cache/
+.pytest_cache/
+.ruff_cache/
+
+# ============================================================================
+# CREDENTIALS & SECRETS
+# ============================================================================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# Credentials
+credentials.json
+secrets.json
+*.key
+*.pem
+*.crt
+
+# ============================================================================
+# DOCKER
+# ============================================================================
+
+# Docker volumes
+volumes/
+
+# ============================================================================
+# MISC
+# ============================================================================
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*.log
+*.pid
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Project specific
+results/
+exports/
+reports/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Downloaded/Generated docs
+docs_generated/
+
+# ============================================================================
+# DOCUMENTACIÓN GENERADA (Descomenta si no quieres subir estos)
+# ============================================================================
+
+# Manual_Usuario_ParcialG12_Actualizado.docx
+# Informe_Aplicacion_ParcialG12.docx
+# diagrama_arquitectura.html
